@@ -1,1 +1,1 @@
-Hi , This is my new git repository.
+Hi 1, This is my new git repository.
